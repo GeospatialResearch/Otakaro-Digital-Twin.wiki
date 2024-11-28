@@ -1,0 +1,1 @@
+All instructions relating to deploying on AWS are found in the [deploy/otakaro directory](https://github.com/GeospatialResearch/Otakaro-Digital-Twin/tree/otakaro_digital_twin/deploy/otakaro)
